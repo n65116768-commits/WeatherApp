@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #fff;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 450px;
+}
+
+/* Search box */
+.search-box {
+  position: relative;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 15px;
+  outline: none;
+  border: none;
+  font-size: 18px;
+
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+.search-box input::placeholder {
+  color: #ddd;
+}
+
+/* Suggestions list */
+#suggestions {
+  list-style: none;
+  position: absolute;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  border-radius: 12px;
+  margin-top: 6px;
+  display: none;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+#suggestions li {
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#suggestions li:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Weather card */
+.weather-card {
+  margin-top: 22px;
+  text-align: center;
+  padding: 25px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+
+  display: none;
+}
+
+.weather-card img {
+  width: 120px;
+}
+
+.weather-card h1 {
+  font-size: 60px;
+  margin-top: 10px;
+}
+
+.details {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.details div {
+  padding: 10px;
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.details span {
+  font-size: 14px;
+  opacity: 0.8;
+}
